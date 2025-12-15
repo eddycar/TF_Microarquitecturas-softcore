@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item value="sistema_base_wrapper.bit" key="sistema_base_wrapper_hw_platform_0-bitFile"/>
+	<item value="sistema_base_wrapper_hw_platform_0" key="programfpga.hwplatform"/>
+	<item value="Auto Detect" key="sistema_base_wrapper_hw_platform_0-device"/>
+	<item value="" key="sistema_base_wrapper_hw_platform_0-bmmFile"/>
+	<item value="false" key="sistema_base_wrapper_hw_platform_0-partial_bit"/>
+	<item value="Local" key="sistema_base_wrapper_hw_platform_0-target"/>
+</section>

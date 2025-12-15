@@ -1,0 +1,12 @@
+vhdl xil_defaultlib  \
+"../../../bd/sistema_base/ipshared/4712/src/des_pkg.vhd" \
+"../../../bd/sistema_base/ipshared/4712/src/des_core.vhd" \
+"../../../bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd" \
+"../../../bd/sistema_base/ipshared/4712/src/key_schedule.vhd" \
+"../../../bd/sistema_base/ipshared/4712/src/des_top.vhd" \
+"../../../bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0.vhd" \
+"../../../bd/sistema_base/ip/sistema_base_des_mod_ip_0_0/sim/sistema_base_des_mod_ip_0_0.vhd" \
+"../../../bd/sistema_base/ip/sistema_base_rst_ps7_0_100M_0/sim/sistema_base_rst_ps7_0_100M_0.vhd" \
+"../../../bd/sistema_base/sim/sistema_base.vhd" \
+
+nosort

@@ -1,0 +1,496 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Dec  9 11:21:48 2025
+# Process ID: 15260
+# Current directory: C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.runs/sistema_base_des_mod_ip_0_0_synth_1
+# Command line: vivado.exe -log sistema_base_des_mod_ip_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source sistema_base_des_mod_ip_0_0.tcl
+# Log file: C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.runs/sistema_base_des_mod_ip_0_0_synth_1/sistema_base_des_mod_ip_0_0.vds
+# Journal file: C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.runs/sistema_base_des_mod_ip_0_0_synth_1\vivado.jou
+#-----------------------------------------------------------
+source sistema_base_des_mod_ip_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/USUARIO/Desktop/Laboratorios/repositorio'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+Command: synth_design -top sistema_base_des_mod_ip_0_0 -part xc7z020clg400-1 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 1984 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 375.742 ; gain = 100.613
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'sistema_base_des_mod_ip_0_0' [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ip/sistema_base_des_mod_ip_0_0/synth/sistema_base_des_mod_ip_0_0.vhd:82]
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-3491] module 'des_mod_ip_v1_0' declared at 'c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0.vhd:5' bound to instance 'U0' of component 'des_mod_ip_v1_0' [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ip/sistema_base_des_mod_ip_0_0/synth/sistema_base_des_mod_ip_0_0.vhd:148]
+INFO: [Synth 8-638] synthesizing module 'des_mod_ip_v1_0' [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0.vhd:49]
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 5 - type: integer 
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-3491] module 'des_mod_ip_v1_0_S_AXI' declared at 'c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd:5' bound to instance 'des_mod_ip_v1_0_S_AXI_inst' of component 'des_mod_ip_v1_0_S_AXI' [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0.vhd:85]
+INFO: [Synth 8-638] synthesizing module 'des_mod_ip_v1_0_S_AXI' [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd:86]
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-226] default block is never used [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd:261]
+INFO: [Synth 8-226] default block is never used [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd:427]
+INFO: [Synth 8-3491] module 'des_top' declared at 'c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_top.vhd:7' bound to instance 'des_top_inst' of component 'des_top' [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd:482]
+INFO: [Synth 8-638] synthesizing module 'des_top' [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_top.vhd:20]
+INFO: [Synth 8-638] synthesizing module 'key_schedule' [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/key_schedule.vhd:20]
+WARNING: [Synth 8-6014] Unused sequential element key_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/key_schedule.vhd:84]
+WARNING: [Synth 8-6014] Unused sequential element CD_tmp_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/key_schedule.vhd:99]
+WARNING: [Synth 8-6014] Unused sequential element subkey_tmp_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/key_schedule.vhd:101]
+INFO: [Synth 8-256] done synthesizing module 'key_schedule' (1#1) [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/key_schedule.vhd:20]
+INFO: [Synth 8-638] synthesizing module 'des_core' [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_core.vhd:20]
+WARNING: [Synth 8-614] signal 'start_latched' is read in the process but is not in the sensitivity list [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_core.vhd:188]
+WARNING: [Synth 8-6014] Unused sequential element ip_result_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_core.vhd:143]
+WARNING: [Synth 8-6014] Unused sequential element L_tmp_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_core.vhd:149]
+WARNING: [Synth 8-6014] Unused sequential element R_tmp_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_core.vhd:150]
+WARNING: [Synth 8-6014] Unused sequential element E_tmp_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_core.vhd:153]
+WARNING: [Synth 8-6014] Unused sequential element xor_tmp_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_core.vhd:156]
+WARNING: [Synth 8-6014] Unused sequential element sbox_out_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_core.vhd:159]
+WARNING: [Synth 8-6014] Unused sequential element perm_out_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_core.vhd:162]
+INFO: [Synth 8-256] done synthesizing module 'des_core' (2#1) [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_core.vhd:20]
+INFO: [Synth 8-256] done synthesizing module 'des_top' (3#1) [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/src/des_top.vhd:20]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg5_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd:255]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg6_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd:256]
+WARNING: [Synth 8-6014] Unused sequential element slv_reg7_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd:257]
+WARNING: [Synth 8-6014] Unused sequential element loc_addr_reg was removed.  [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd:259]
+INFO: [Synth 8-256] done synthesizing module 'des_mod_ip_v1_0_S_AXI' (4#1) [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0_S_AXI.vhd:86]
+INFO: [Synth 8-256] done synthesizing module 'des_mod_ip_v1_0' (5#1) [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ipshared/4712/hdl/des_mod_ip_v1_0.vhd:49]
+INFO: [Synth 8-256] done synthesizing module 'sistema_base_des_mod_ip_0_0' (6#1) [c:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.srcs/sources_1/bd/sistema_base/ip/sistema_base_des_mod_ip_0_0/synth/sistema_base_des_mod_ip_0_0.vhd:82]
+WARNING: [Synth 8-3331] design key_schedule has unconnected port key_i[56]
+WARNING: [Synth 8-3331] design key_schedule has unconnected port key_i[48]
+WARNING: [Synth 8-3331] design key_schedule has unconnected port key_i[40]
+WARNING: [Synth 8-3331] design key_schedule has unconnected port key_i[32]
+WARNING: [Synth 8-3331] design key_schedule has unconnected port key_i[24]
+WARNING: [Synth 8-3331] design key_schedule has unconnected port key_i[16]
+WARNING: [Synth 8-3331] design key_schedule has unconnected port key_i[8]
+WARNING: [Synth 8-3331] design key_schedule has unconnected port key_i[0]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_AWPROT[2]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_AWPROT[1]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_AWPROT[0]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_ARPROT[2]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_ARPROT[1]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_ARPROT[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 434.094 ; gain = 158.965
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 434.094 ; gain = 158.965
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 434.094 ; gain = 158.965
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 792.500 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 792.500 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.128 . Memory (MB): peak = 795.906 ; gain = 3.406
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 795.906 ; gain = 520.777
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 795.906 ; gain = 520.777
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 795.906 ; gain = 520.777
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'key_schedule'
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[0]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[1]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[2]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[3]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[4]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[5]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[6]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[7]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[8]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[9]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[10]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[11]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[12]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[13]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[14]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "subkeys_reg_reg[15]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "C_reg" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "subkeys_o[0]" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "sk_done_o" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next_state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'des_core'
+INFO: [Synth 8-5544] ROM "L_reg" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "subkeys[0]" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "data_o" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "data" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "next_state" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                              000 |                              000
+                    pc_1 |                              001 |                              001
+                   shift |                              010 |                              010
+                    pc_2 |                              011 |                              011
+                    done |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'sequential' in module 'key_schedule'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                           000001 |                              000
+            load_subkeys |                           000010 |                              001
+               init_perm |                           000100 |                              010
+              round_proc |                           001000 |                              011
+              final_perm |                           010000 |                              100
+                    done |                           100000 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'des_core'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 795.906 ; gain = 520.777
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 2     
++---XORs : 
+	   2 Input     48 Bit         XORs := 1     
+	   2 Input     32 Bit         XORs := 1     
++---Registers : 
+	               64 Bit    Registers := 2     
+	               48 Bit    Registers := 48    
+	               32 Bit    Registers := 8     
+	               28 Bit    Registers := 2     
+	                5 Bit    Registers := 4     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 9     
++---Muxes : 
+	   2 Input     48 Bit        Muxes := 16    
+	   6 Input     32 Bit        Muxes := 2     
+	   2 Input     32 Bit        Muxes := 5     
+	   8 Input     32 Bit        Muxes := 5     
+	   2 Input     28 Bit        Muxes := 2     
+	   5 Input     28 Bit        Muxes := 2     
+	   6 Input      6 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 2     
+	   5 Input      5 Bit        Muxes := 1     
+	   4 Input      5 Bit        Muxes := 125   
+	   6 Input      5 Bit        Muxes := 1     
+	   4 Input      4 Bit        Muxes := 3     
+	   5 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 21    
+	   5 Input      1 Bit        Muxes := 21    
+	   6 Input      1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module key_schedule 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               48 Bit    Registers := 32    
+	               28 Bit    Registers := 2     
+	                5 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     48 Bit        Muxes := 16    
+	   2 Input     28 Bit        Muxes := 2     
+	   5 Input     28 Bit        Muxes := 2     
+	   5 Input      5 Bit        Muxes := 1     
+	   5 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 16    
+	   5 Input      1 Bit        Muxes := 21    
+Module des_core 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input     48 Bit         XORs := 1     
+	   2 Input     32 Bit         XORs := 1     
++---Registers : 
+	               64 Bit    Registers := 2     
+	               48 Bit    Registers := 16    
+	               32 Bit    Registers := 2     
+	                5 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   6 Input     32 Bit        Muxes := 2     
+	   6 Input      6 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 2     
+	   4 Input      5 Bit        Muxes := 125   
+	   6 Input      5 Bit        Muxes := 1     
+	   4 Input      4 Bit        Muxes := 3     
+	   6 Input      1 Bit        Muxes := 4     
+Module des_mod_ip_v1_0_S_AXI 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 6     
+	                5 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 5     
+	   8 Input     32 Bit        Muxes := 5     
+	   2 Input      1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[0]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[1]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[2]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[3]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[4]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[5]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[6]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[7]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[8]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[9]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[10]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[11]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[12]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[13]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[14]" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "key_schedule_inst/subkeys_reg_reg[15]" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-3331] design des_top has unconnected port key_i[56]
+WARNING: [Synth 8-3331] design des_top has unconnected port key_i[48]
+WARNING: [Synth 8-3331] design des_top has unconnected port key_i[40]
+WARNING: [Synth 8-3331] design des_top has unconnected port key_i[32]
+WARNING: [Synth 8-3331] design des_top has unconnected port key_i[24]
+WARNING: [Synth 8-3331] design des_top has unconnected port key_i[16]
+WARNING: [Synth 8-3331] design des_top has unconnected port key_i[8]
+WARNING: [Synth 8-3331] design des_top has unconnected port key_i[0]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_AWPROT[2]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_AWPROT[1]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_AWPROT[0]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_ARPROT[2]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_ARPROT[1]
+WARNING: [Synth 8-3331] design des_mod_ip_v1_0_S_AXI has unconnected port S_AXI_ARPROT[0]
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\U0/des_mod_ip_v1_0_S_AXI_inst /des_top_inst/\key_schedule_inst/round_cnt_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\U0/des_mod_ip_v1_0_S_AXI_inst /des_top_inst/\des_core_inst/round_cnt_reg[4] )
+INFO: [Synth 8-3886] merging instance 'U0/des_mod_ip_v1_0_S_AXI_inst/axi_rresp_reg[0]' (FDRE) to 'U0/des_mod_ip_v1_0_S_AXI_inst/axi_rresp_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\U0/des_mod_ip_v1_0_S_AXI_inst /\axi_rresp_reg[1] )
+INFO: [Synth 8-3886] merging instance 'U0/des_mod_ip_v1_0_S_AXI_inst/axi_bresp_reg[0]' (FDRE) to 'U0/des_mod_ip_v1_0_S_AXI_inst/axi_bresp_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\U0/des_mod_ip_v1_0_S_AXI_inst /\axi_bresp_reg[1] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 795.906 ; gain = 520.777
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 795.906 ; gain = 520.777
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 796.887 ; gain = 521.758
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 829.133 ; gain = 554.004
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 829.133 ; gain = 554.004
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 829.133 ; gain = 554.004
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 829.133 ; gain = 554.004
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 829.133 ; gain = 554.004
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 829.133 ; gain = 554.004
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 829.133 ; gain = 554.004
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |LUT1  |     1|
+|2     |LUT2  |     6|
+|3     |LUT3  |   774|
+|4     |LUT4  |    49|
+|5     |LUT5  |   143|
+|6     |LUT6  |   329|
+|7     |MUXF7 |    80|
+|8     |FDRE  |  2778|
+|9     |FDSE  |     5|
++------+------+------+
+
+Report Instance Areas: 
++------+-------------------------------+----------------------+------+
+|      |Instance                       |Module                |Cells |
++------+-------------------------------+----------------------+------+
+|1     |top                            |                      |  4165|
+|2     |  U0                           |des_mod_ip_v1_0       |  4165|
+|3     |    des_mod_ip_v1_0_S_AXI_inst |des_mod_ip_v1_0_S_AXI |  4161|
+|4     |      des_top_inst             |des_top               |  3823|
+|5     |        des_core_inst          |des_core              |  1369|
+|6     |        key_schedule_inst      |key_schedule          |  2454|
++------+-------------------------------+----------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 829.133 ; gain = 554.004
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 14 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 829.133 ; gain = 192.191
+Synthesis Optimization Complete : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 829.133 ; gain = 554.004
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 80 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 829.133 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+82 Infos, 44 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:31 ; elapsed = 00:00:34 . Memory (MB): peak = 829.133 ; gain = 561.074
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 829.133 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.runs/sistema_base_des_mod_ip_0_0_synth_1/sistema_base_des_mod_ip_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP sistema_base_des_mod_ip_0_0, cache-ID = 85a2745b338936af
+INFO: [Coretcl 2-1174] Renamed 5 cell refs.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 829.133 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/des_mod/des_mod.runs/sistema_base_des_mod_ip_0_0_synth_1/sistema_base_des_mod_ip_0_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file sistema_base_des_mod_ip_0_0_utilization_synth.rpt -pb sistema_base_des_mod_ip_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  9 11:22:29 2025...

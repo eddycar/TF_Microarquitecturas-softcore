@@ -1,0 +1,36 @@
+
+#include "xparameters.h"
+#include <stdio.h>
+#include "platform.h"
+#include "xil_printf.h"
+#include "des_cripto_ip.h"
+
+// Máscaras para el registro de control (SLV_REG0)
+#define MASK_RST         0x01 // Bit 0
+#define MASK_ENABLE      0x02 // Bit 1
+#define MASK_ENC_DEC_MODE 0x04 // Bit 2 (0=Encriptar, 1=Desencriptar)
+
+int main()
+{
+	/*
+	 Agregar bit de reset, el bit de enable y el bit de enc_dec_mode
+	 * */
+	u64 data_to_process = 0x12345678ABCDABCDULL; // Ejemplo de dato de 64 bits
+	u64 des_key_input   = 0xFFEEDDCCBBAA9988ULL; // Ejemplo de clave de 64 bits
+	u64 data_encrypted_output;
+
+	u32 control_value;
+
+    init_platform();
+    xil_printf("-- Inicio del Algoritmo DES --\r\n");
+
+
+
+   // DES_CRIPTO_IP_mWriteReg(XPAR_DES_CRIPTO_IP_0_DEVICE_ID, DES_CRIPTO_IP_S_AXI_SLV_REG1_OFFSET , data);
+   // DES_CRIPTO_IP_mWriteReg(XPAR_DES_CRIPTO_IP_0_DEVICE_ID, DES_CRIPTO_IP_S_AXI_SLV_REG2_OFFSET , data);
+   // DES_CRIPTO_IP_mReadReg(XPAR_DES_CRIPTO_IP_0_DEVICE_ID, DES_CRIPTO_IP_S_AXI_SLV_REG6_OFFSET);
+
+
+    cleanup_platform();
+    return 0;
+}

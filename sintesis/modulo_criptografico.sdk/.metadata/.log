@@ -1,0 +1,1121 @@
+!SESSION 2025-12-02 14:01:22.511 -----------------------------------------------
+eclipse.buildId=2018.3
+java.version=1.8.0_112
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=es_CO
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk
+
+This is a continuation of log file C:\Users\USUARIO\Desktop\TF_Microarquitecturas-softcore\sintesis\modulo_criptografico.sdk\.metadata\.bak_0.log
+Created Time: 2025-12-02 17:10:57.867
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:10:57.867
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:10:58.624
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:10:58.629
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:10:58.679
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:10:59.416
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:10:59.420
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:10:59.459
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:11:00.229
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:11:00.239
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:11:00.290
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:11:00.999
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.processLine(ConsoleOutputSniffer.java:178)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.access$0(ConsoleOutputSniffer.java:174)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.checkLine(ConsoleOutputSniffer.java:99)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.write(ConsoleOutputSniffer.java:58)
+	at java.io.OutputStream.write(OutputStream.java:75)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.run(ProcessClosure.java:57)
+
+!ENTRY org.eclipse.cdt.core 4 0 2025-12-02 17:11:01.059
+!MESSAGE Error
+!STACK 0
+java.lang.NullPointerException
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer.closeConsoleOutputStream(ConsoleOutputSniffer.java:160)
+	at org.eclipse.cdt.internal.core.ConsoleOutputSniffer$ConsoleOutputStream.close(ConsoleOutputSniffer.java:68)
+	at org.eclipse.cdt.internal.core.ProcessClosure$ReaderThread.close(ProcessClosure.java:98)
+	at org.eclipse.cdt.internal.core.ProcessClosure.isAlive(ProcessClosure.java:193)
+	at org.eclipse.cdt.core.CommandLauncher.waitAndRead(CommandLauncher.java:259)
+	at org.eclipse.cdt.internal.core.BuildRunnerHelper.build(BuildRunnerHelper.java:273)
+	at org.eclipse.cdt.make.core.MakeBuilder.invokeMake(MakeBuilder.java:219)
+	at org.eclipse.cdt.make.core.MakeBuilder.build(MakeBuilder.java:108)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:735)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:42)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:206)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:246)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:301)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:42)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:304)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:360)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:383)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:144)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:235)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:55)
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:08.429
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss ], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:08.429
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss ], Result: [null, ]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:08.439
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:08.439
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Result: [null, {"procname": "ps7_cortexa9_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:08.439
+!MESSAGE XSCT Command: [::hsi::utils::closesw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:08.439
+!MESSAGE XSCT command with result: [::hsi::utils::closesw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Result: [null, ]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.539
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.539
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#13]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.539
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.550
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.550
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.553
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.553
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.564
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.564
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.577
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Result: [null, ]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.577
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.582
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is configured]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.582
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.583
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#13]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.583
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.587
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.587
+!MESSAGE XSCT Command: [version -server], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.587
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.3]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.587
+!MESSAGE XSCT Command: [version], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.589
+!MESSAGE XSCT command with result: [version], Result: [null, xsct 2018.3
+SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.589
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.591
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.591
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.603
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.603
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.609
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.609
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.619
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.619
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.619
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.619
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.634
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.634
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.639
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.639
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.650
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.650
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.655
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.655
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.666
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.666
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.671
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.671
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.681
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.681
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Arty Z7 003017BC9347A" && level == 0}], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.692
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Arty Z7 003017BC9347A" && level == 0}], Result: [null, ]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.693
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.694
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.694
+!MESSAGE XSCT Command: [source C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/ps7_init.tcl], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.694
+!MESSAGE XSCT command with result: [source C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/ps7_init.tcl], Result: [null, ]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.694
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.709
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.709
+!MESSAGE XSCT Command: [loadhw -hw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.709
+!MESSAGE XSCT command with result: [loadhw -hw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]], Result: [null, design_1_wrapper_11]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.709
+!MESSAGE XSCT Command: [configparams force-mem-access 1], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.709
+!MESSAGE XSCT command with result: [configparams force-mem-access 1], Result: [null, ]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.709
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.725
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.729
+!MESSAGE XSCT Command: [stop], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.842
+!MESSAGE XSCT command with result: [stop], Result: [null, ]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.842
+!MESSAGE XSCT Command: [ps7_init], Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:11.842
+!MESSAGE XSCT command with result: [ps7_init], Result: [{Format=AP transaction error, DAP status f0000021, Time=1764713471842, Code=1}, ]. Thread: Worker-45
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:27.661
+!MESSAGE XSCT Command: [::hsi::utils::get_addr_tag_info -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:27.663
+!MESSAGE XSCT command with result: [::hsi::utils::get_addr_tag_info -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, {"ps7_cortexa9_0": "",
+"ps7_cortexa9_1": "",
+}]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.327
+!MESSAGE XSCT Command: [::hsi::utils::get_bram_blocks C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.331
+!MESSAGE XSCT command with result: [::hsi::utils::get_bram_blocks C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.331
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.333
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#13]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.333
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.337
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.337
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.341
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.342
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.354
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.354
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.369
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:30.369
+!MESSAGE XSCT Command: [fpga -file C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:34.036
+!MESSAGE XSCT command with result: [fpga -file C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit], Result: [{Format=fpga configuration failed. DONE PIN is not HIGH, Time=1764713494036, Code=1}, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:47.159
+!MESSAGE XSCT Command: [::hsi::utils::get_addr_tag_info -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:47.165
+!MESSAGE XSCT command with result: [::hsi::utils::get_addr_tag_info -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, {"ps7_cortexa9_0": "",
+"ps7_cortexa9_1": "",
+}]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.865
+!MESSAGE XSCT Command: [::hsi::utils::get_bram_blocks C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.868
+!MESSAGE XSCT command with result: [::hsi::utils::get_bram_blocks C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.868
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.869
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#13]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.871
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.876
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.876
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.882
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.882
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.894
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.894
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.913
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:48.914
+!MESSAGE XSCT Command: [fpga -file C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:11:52.559
+!MESSAGE XSCT command with result: [fpga -file C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit], Result: [{Format=fpga configuration failed. DONE PIN is not HIGH, Time=1764713512558, Code=1}, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:15.610
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss ], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:15.612
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss ], Result: [null, ]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:15.612
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:15.617
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Result: [null, {"procname": "ps7_cortexa9_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:15.617
+!MESSAGE XSCT Command: [::hsi::utils::closesw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:15.617
+!MESSAGE XSCT command with result: [::hsi::utils::closesw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Result: [null, ]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:17.212
+!MESSAGE XSCT Command: [::hsi::utils::get_addr_tag_info -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:17.212
+!MESSAGE XSCT command with result: [::hsi::utils::get_addr_tag_info -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, {"ps7_cortexa9_0": "",
+"ps7_cortexa9_1": "",
+}]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.563
+!MESSAGE XSCT Command: [::hsi::utils::get_bram_blocks C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.567
+!MESSAGE XSCT command with result: [::hsi::utils::get_bram_blocks C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.567
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.567
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#13]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.567
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.573
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.573
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.576
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.576
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.588
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.588
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.602
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:18.603
+!MESSAGE XSCT Command: [fpga -file C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:22.246
+!MESSAGE XSCT command with result: [fpga -file C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit], Result: [{Format=fpga configuration failed. DONE PIN is not HIGH, Time=1764713602246, Code=1}, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:50.068
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss ], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:50.072
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss ], Result: [null, ]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:50.072
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:50.074
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Result: [null, {"procname": "ps7_cortexa9_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:50.074
+!MESSAGE XSCT Command: [::hsi::utils::closesw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:50.075
+!MESSAGE XSCT command with result: [::hsi::utils::closesw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Result: [null, ]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.853
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.855
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#13]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.855
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.861
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.861
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.861
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.861
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.876
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.876
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.987
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.987
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:13:55.989
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is not configured]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.481
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.481
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#13]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.481
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.486
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.486
+!MESSAGE XSCT Command: [version -server], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.486
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.3]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.491
+!MESSAGE XSCT Command: [version], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.491
+!MESSAGE XSCT command with result: [version], Result: [null, xsct 2018.3
+SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.491
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.493
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.493
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.509
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.509
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.511
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.511
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.527
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.528
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.535
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.535
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.549
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.549
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.554
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.554
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.566
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.567
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.571
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.572
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.581
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.581
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.581
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.581
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.601
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.601
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Arty Z7 003017BC9347A" && level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.611
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Arty Z7 003017BC9347A" && level == 0}], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.611
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.611
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.611
+!MESSAGE XSCT Command: [source C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/ps7_init.tcl], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.611
+!MESSAGE XSCT command with result: [source C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/ps7_init.tcl], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.620
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.651
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.651
+!MESSAGE XSCT Command: [loadhw -hw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.661
+!MESSAGE XSCT command with result: [loadhw -hw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]], Result: [null, design_1_wrapper_11]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.661
+!MESSAGE XSCT Command: [configparams force-mem-access 1], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.661
+!MESSAGE XSCT command with result: [configparams force-mem-access 1], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.661
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.676
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.676
+!MESSAGE XSCT Command: [stop], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.776
+!MESSAGE XSCT command with result: [stop], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:15.776
+!MESSAGE XSCT Command: [ps7_init], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.014
+!MESSAGE XSCT command with result: [ps7_init], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.014
+!MESSAGE XSCT Command: [ps7_post_config], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.031
+!MESSAGE XSCT command with result: [ps7_post_config], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.031
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.046
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.046
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.151
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.151
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.165
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.165
+!MESSAGE XSCT Command: [dow C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto/Debug/des_cripto.elf], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.256
+!MESSAGE XSCT command with result: [dow C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto/Debug/des_cripto.elf], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.256
+!MESSAGE XSCT Command: [configparams force-mem-access 0], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.261
+!MESSAGE XSCT command with result: [configparams force-mem-access 0], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.266
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.281
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.281
+!MESSAGE XSCT Command: [con], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.297
+!MESSAGE XSCT command with result: [con], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.298
+!MESSAGE XSCT Command: [disconnect tcfchan#13], Thread: Thread-1437
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:16.301
+!MESSAGE XSCT command with result: [disconnect tcfchan#13], Result: [null, ]. Thread: Thread-1437
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:22.991
+!MESSAGE XSCT Command: [ ::hsi::utils::set_current_hw_sw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss ], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:23.724
+!MESSAGE XSCT command with result: [ ::hsi::utils::set_current_hw_sw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss ], Result: [null, ]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:23.724
+!MESSAGE XSCT Command: [::hsi::utils::get_hw_sw_details -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:23.724
+!MESSAGE XSCT command with result: [::hsi::utils::get_hw_sw_details -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Result: [null, {"procname": "ps7_cortexa9_0",
+"osname": "standalone",
+"osver": "6.8",
+}]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:23.724
+!MESSAGE XSCT Command: [::hsi::utils::closesw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:23.724
+!MESSAGE XSCT command with result: [::hsi::utils::closesw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto_bsp/system.mss], Result: [null, ]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:27.677
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:29.827
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#14]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:29.828
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:30.055
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:30.055
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:30.061
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:30.061
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:30.075
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:30.076
+!MESSAGE XSCT Command: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:30.196
+!MESSAGE XSCT command with result: [targets -set -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==0} -index 1], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:30.196
+!MESSAGE XSCT Command: [fpga -state], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:30.262
+!MESSAGE XSCT command with result: [fpga -state], Result: [null, FPGA is not configured]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.071
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.073
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#14]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.073
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.079
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.080
+!MESSAGE XSCT Command: [version -server], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.091
+!MESSAGE XSCT command with result: [version -server], Result: [null, 2018.3]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.091
+!MESSAGE XSCT Command: [version], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.091
+!MESSAGE XSCT command with result: [version], Result: [null, xsct 2018.3
+SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.091
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.096
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.096
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.106
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.111
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.117
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.117
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.126
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.126
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.133
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.133
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.150
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.150
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.156
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.156
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.165
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.165
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.171
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.171
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.187
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.187
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.192
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null,   1* Digilent Arty Z7 003017BC9347A]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.192
+!MESSAGE XSCT Command: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.201
+!MESSAGE XSCT command with result: [jtag targets -filter {jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A" && level==1}], Result: [null,      2  arm_dap (idcode 4ba00477 irlen 4)
+     3  xc7z020 (idcode 23727093 irlen 6 fpga)]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.206
+!MESSAGE XSCT Command: [jtag targets -set -filter {name =~ "Digilent Arty Z7 003017BC9347A" && level == 0}], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.217
+!MESSAGE XSCT command with result: [jtag targets -set -filter {name =~ "Digilent Arty Z7 003017BC9347A" && level == 0}], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.217
+!MESSAGE XSCT Command: [jtag frequency], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.217
+!MESSAGE XSCT command with result: [jtag frequency], Result: [null, 15000000]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.217
+!MESSAGE XSCT Command: [source C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/ps7_init.tcl], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.221
+!MESSAGE XSCT command with result: [source C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/ps7_init.tcl], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.221
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.356
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.356
+!MESSAGE XSCT Command: [loadhw -hw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.386
+!MESSAGE XSCT command with result: [loadhw -hw C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf -mem-ranges [list {0x40000000 0xbfffffff}]], Result: [null, design_1_wrapper_12]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.387
+!MESSAGE XSCT Command: [configparams force-mem-access 1], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.391
+!MESSAGE XSCT command with result: [configparams force-mem-access 1], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.391
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.402
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.402
+!MESSAGE XSCT Command: [stop], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.746
+!MESSAGE XSCT command with result: [stop], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:32.746
+!MESSAGE XSCT Command: [ps7_init], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:33.993
+!MESSAGE XSCT command with result: [ps7_init], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:33.993
+!MESSAGE XSCT Command: [ps7_post_config], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:34.001
+!MESSAGE XSCT command with result: [ps7_post_config], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:34.006
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:34.214
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:34.214
+!MESSAGE XSCT Command: [rst -processor], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:34.268
+!MESSAGE XSCT command with result: [rst -processor], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:34.268
+!MESSAGE XSCT Command: [targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:34.292
+!MESSAGE XSCT command with result: [targets -set -nocase -filter {name =~ "ARM*#0" && jtag_cable_name =~ "Digilent Arty Z7 003017BC9347A"} -index 0], Result: [null, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:34.292
+!MESSAGE XSCT Command: [dow C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto/Debug/des_cripto.elf], Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:14:36.440
+!MESSAGE XSCT command with result: [dow C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/des_cripto/Debug/des_cripto.elf], Result: [{Format=Memory write error at 0x100000. APB AP transaction error, DAP status f0000021, Time=1764713676440, Code=1}, ]. Thread: Worker-47
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:49.145
+!MESSAGE XSCT Command: [::hsi::utils::get_addr_tag_info -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:49.145
+!MESSAGE XSCT command with result: [::hsi::utils::get_addr_tag_info -json C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, {"ps7_cortexa9_0": "",
+"ps7_cortexa9_1": "",
+}]. Thread: main
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:50.872
+!MESSAGE XSCT Command: [::hsi::utils::get_bram_blocks C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:50.879
+!MESSAGE XSCT command with result: [::hsi::utils::get_bram_blocks C:/Users/USUARIO/Desktop/TF_Microarquitecturas-softcore/sintesis/modulo_criptografico.sdk/design_1_wrapper_hw_platform_0/system.hdf ], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:50.882
+!MESSAGE XSCT Command: [connect -url tcp:127.0.0.1:3121], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:50.888
+!MESSAGE XSCT command with result: [connect -url tcp:127.0.0.1:3121], Result: [null, tcfchan#14]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:50.888
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:53.892
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:56.902
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:59.906
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:32:59.906
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:33:02.912
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null, ]. Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:33:05.922
+!MESSAGE XSCT Command: [jtag targets -filter {level == 0}], Thread: ModalContext
+
+!ENTRY com.xilinx.sdk.utils 0 0 2025-12-02 17:33:08.926
+!MESSAGE XSCT command with result: [jtag targets -filter {level == 0}], Result: [null, ]. Thread: ModalContext
+
+!ENTRY org.eclipse.tcf 4 0 2025-12-04 14:24:59.946
+!MESSAGE Cannot send datagram packet to /192.168.2.5
+!STACK 0
+java.net.SocketException: Network is unreachable: Datagram send failed
+	at java.net.TwoStacksPlainDatagramSocketImpl.send(Native Method)
+	at java.net.DatagramSocket.send(DatagramSocket.java:693)
+	at org.eclipse.tcf.internal.services.local.LocatorService.sendDatagramPacket(LocatorService.java:947)
+	at org.eclipse.tcf.internal.services.local.LocatorService.sendPeersRequest(LocatorService.java:1029)
+	at org.eclipse.tcf.internal.services.local.LocatorService.access$15(LocatorService.java:1026)
+	at org.eclipse.tcf.internal.services.local.LocatorService$7.run(LocatorService.java:727)
+	at org.eclipse.tcf.EventQueue.run(EventQueue.java:95)
+	at java.lang.Thread.run(Thread.java:745)
+
+!ENTRY com.xilinx.sdk.utils 1 0 2025-12-05 05:22:50.221
+!MESSAGE Executed Webtalk command
